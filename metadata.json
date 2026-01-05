@@ -1,0 +1,5 @@
+{
+  "name": "Arabic Text OCR",
+  "description": "An application that extracts Arabic text from uploaded or pasted screenshots using Gemini's vision capabilities.",
+  "requestFramePermissions": []
+}
